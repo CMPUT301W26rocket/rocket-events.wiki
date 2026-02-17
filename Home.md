@@ -15,7 +15,7 @@ We are aiming to make an event lottery app that allows users to join a waiting l
 
 
 ## Meetings
-[Meeting 1](url)
+[Meeting 1](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-1-%E2%80%90-February-5,-2026)
 
 [Meeting 2](url)
 
