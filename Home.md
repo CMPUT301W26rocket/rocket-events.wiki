@@ -1,4 +1,4 @@
-# Welcome to the Rocket-Events Wiki!
+# Welcome to the Rocket-Events Wiki🚀!
 
 We are aiming to make an event lottery app that allows users to join a waiting list for community events managed by organizers, with event sign-up, cancelation, and much more! 
 
