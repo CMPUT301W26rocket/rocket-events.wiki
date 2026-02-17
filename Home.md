@@ -1,31 +1,32 @@
-# Event Lottery System Application (Draft overview page!)
+# Welcome to the Rocket-Events Wiki!
 
-## Overview
-This project is an Android application that implements a lottery-based registration
-system for community events. The system ensures fair and accessible event sign-up
-by allowing users to join a waiting list and randomly selecting participants after
-the registration period closes.
+We are aiming to make an event lottery app that allows users to join a waiting list for community events managed by organizers, with event sign-up, cancelation, and much more! 
 
-## Actors
-- Entrant
-- Organizer
-- Administrator
+## Members
 
-## Core Features
-- Waiting list lottery system
-- QR code event access
-- Firebase backend integration
-- Role-based permissions
-- Image upload for event posters
-- Optional geolocation verification
+| CCID | Github Username |
+|----------|----------|
+| gurbanov | Gurbnova |
+| montoyac | 1603661 |
+| dstaple1 | Hattero |
+| wewanchu | ewanchukwilliam |
+| mashahin | MazenShahinn |
 
-## Repository Structure
-- Product Backlog (GitHub Issues)
-- UI Mockups
-- Storyboards
-- CRC Cards
-- Sprint Planning
 
-## Team Members
+
+## Meetings
+[Meeting 1](url)
+
+[Meeting 2](url)
+
+## Project Milestones
+* Part 1:
+  * [team.txt](https://github.com/CMPUT301W26rocket/rocket-events/blob/main/doc/team.txt)
+* Part 2:
+  * [CRC Cards](url)
+  * [Product Backlog](url)
+  * [StoryBoard Sequences](url)
+* Part 3:
+* Part 4:
 
 
