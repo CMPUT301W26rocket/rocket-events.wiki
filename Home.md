@@ -23,7 +23,7 @@ We are aiming to make an event lottery app that allows users to join a waiting l
 * Part 1:
   * [team.txt](https://github.com/CMPUT301W26rocket/rocket-events/blob/main/doc/team.txt)
 * Part 2:
-  * [CRC Cards](url)
+  * [CRC Cards](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Part-2:-CRC-Cards)
   * [Product Backlog](url)
   * [StoryBoard Sequences](url)
 * Part 3:
