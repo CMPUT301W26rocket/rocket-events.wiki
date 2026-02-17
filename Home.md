@@ -14,10 +14,10 @@ We are aiming to make an event lottery app that allows users to join a waiting l
 
 
 
-## Meetings
-[Meeting 1](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-1-%E2%80%90-February-5,-2026)
+## Meeting Minutes
+* [Meeting 1](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-1-%E2%80%90-February-5,-2026)
 
-[Meeting 2](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-2-%E2%80%90-February-12,-2026)
+* [Meeting 2](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-2-%E2%80%90-February-12,-2026)
 
 ## Project Milestones
 * Part 1:
