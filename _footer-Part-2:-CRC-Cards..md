@@ -23,3 +23,84 @@
 | Reads event data from Firebase | FirebaseConnector |
 | Writes waiting list updates to Firebase | FirebaseConnector |
 | Fetches entrant history/status for events | FirebaseConnector |
+
+### MyWaitlistsActivity
+| Responsibilities | Collaborators |
+|---|---|
+| Displays list of events the entrant has joined (“My Waitlists”) | EventRepository |
+| Provides Leave/Withdraw action for a selected event | WaitingListController |
+| On leave, requests WaitingListController to remove entrant from the event waiting list | WaitingListController |
+| Updates UI after leave (removes event, refreshes list/count) | WaitingListController |
+| Shows success/error message after leave attempt | WaitingListController |
+
+### EventsListActivity
+| Responsibilities | Collaborators |
+|---|---|
+| Displays a list of events available to join | EventRepository |
+| Supports selecting an event to open EventDetailsActivity | EventDetailsActivity |
+| Displays current filters (interests/availability) applied to the list | FilterController |
+| Refreshes the list when filters change | FilterController, EventRepository |
+| Shows empty state when no events match | EventRepository |
+
+### FilterController
+| Responsibilities | Collaborators |
+|---|---|
+| Stores entrant filter choices (interests & availability) | UserRepository |
+| Applies filter criteria to the event list query/results | EventRepository |
+| Provides “Apply” and “Clear” filter actions | EventsListActivity |
+| Ensures filters are valid (e.g., availability range makes sense) | RegistrationValidator |
+
+### ProfileActivity
+| Responsibilities | Collaborators |
+|---|---|
+| Displays entrant profile info (name, email, optional phone) | UserRepository |
+| Navigates to EditProfileActivity to update profile fields | EditProfileActivity |
+| Provides Delete Profile action with confirmation | ProfileController |
+| Refreshes displayed profile after edits | UserRepository |
+| Shows success/error messages for profile actions | ProfileController |
+
+### EditProfileActivity
+| Responsibilities | Collaborators |
+|---|---|
+| Accepts profile inputs/edits (name, email, optional phone) | ProfileController |
+| Validates inputs before saving | ProfileValidator |
+| Submits profile changes to ProfileController | ProfileController |
+| Shows success/error feedback and returns to ProfileActivity | ProfileController |
+
+### HistoryActivity
+| Responsibilities | Collaborators |
+|---|---|
+| Displays entrant’s event history list | HistoryRepository |
+| Shows a status per event (waitlisted, etc) | HistoryRepository |
+| Sorts history in a consistent order (e.g., most recent first) | HistoryRepository |
+
+### ProfileController
+| Responsibilities | Collaborators |
+|---|---|
+| Creates initial profile if missing when user first enters profile flow | UserRepository |
+| Updates entrant profile fields in Firebase | UserRepository |
+| Validates profile edits using ProfileValidator | ProfileValidator |
+| Deletes entrant profile after confirmation | UserRepository |
+
+### UserRepository (Firebase)
+| Responsibilities | Collaborators |
+|---|---|
+| Reads entrant profile data from Firebase | FirebaseConnector |
+| Writes entrant profile data to Firebase | FirebaseConnector |
+| Updates entrant interests for filtering  | FirebaseConnector |
+| Deletes entrant profile data from Firebase | FirebaseConnector |
+
+### HistoryRepository (Firebase)
+| Responsibilities | Collaborators |
+|---|---|
+| Fetches entrant event history/status records from Firebase | FirebaseConnector |
+| Maps stored records into display friendly history items | FirebaseConnector |
+| Deletes entrant history when profile is deleted (if required) | FirebaseConnector |
+
+### ProfileValidator
+| Responsibilities | Collaborators |
+|---|---|
+| Validates required fields (name, email) | EditProfileActivity |
+| Validates email format and optional phone format | EditProfileActivity |
+| Returns validation errors for UI display | ProfileController |
+
