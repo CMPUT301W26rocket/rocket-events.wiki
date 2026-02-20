@@ -20,6 +20,9 @@ Storyboard 7: Event History Flow
 
 Storyboard 8: Organizer Dashboard & Event Creation Flow
 
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/1afcf44f-962d-4127-a096-fdc273ebc79f" />
+
+
 
 
 # Admin Storyboards
