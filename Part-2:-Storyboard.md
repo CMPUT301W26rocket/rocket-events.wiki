@@ -1,6 +1,6 @@
 # Entrant Storyboards
 
-**Storyboard 1: App Launch & Role Identification Flow**
+## Storyboard 1: App Launch & Role Identification Flow
 
 <img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/73bcb56a-4391-41d6-afb7-36272aa968eb" />
 
