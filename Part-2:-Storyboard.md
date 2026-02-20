@@ -2,7 +2,7 @@
 
 **Storyboard 1: App Launch & Role Identification Flow**
 
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/73bcb56a-4391-41d6-afb7-36272aa968eb" />
+<img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/73bcb56a-4391-41d6-afb7-36272aa968eb" />
 
 **Storyboard 2: Browse & View Event Flow**
 
@@ -20,7 +20,7 @@
 
 **Storyboard 8: Organizer Dashboard & Event Creation Flow**
 
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/1afcf44f-962d-4127-a096-fdc273ebc79f" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1afcf44f-962d-4127-a096-fdc273ebc79f" />
 
 **Storyboard 9: Manage Event & Run Lottery Flow**
 
