@@ -13,18 +13,21 @@
 
 # Organizer Storyboards
 
-**Storyboard 8: Organizer Dashboard & Event Creation Flow**
+## Storyboard 8: Organizer Dashboard & Event Creation Flow
 
 <img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/5c398af2-82c0-4dff-8a32-9b4bc68c4ea7" />
 
-**Storyboard 9: Manage Event & Run Lottery Flow**
+## Storyboard 9: Manage Event & Run Lottery Flow
 
 <img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/b10cdf68-c663-411d-a6d5-9abc24910659" />
 
-**Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow**
+## Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow
 
 <img width="1000" height="780" alt="image" src="https://github.com/user-attachments/assets/6a1ffdc0-19ce-49dd-b626-17eab1c34217" />
 
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/c10ae00e-7ef1-43a9-9ca7-2b452f40c9a2" />
+## Storyboard 11: Organizer to Entrant Switch
+
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/acf403ad-e88e-4c45-9992-23c546d53bbd" />
+
 
 # Admin Storyboards
