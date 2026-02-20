@@ -23,6 +23,6 @@
 
 **Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow**
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/6a1ffdc0-19ce-49dd-b626-17eab1c34217" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/6a1ffdc0-19ce-49dd-b626-17eab1c34217" />
 
 # Admin Storyboards
