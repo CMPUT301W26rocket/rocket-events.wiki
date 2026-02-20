@@ -15,11 +15,11 @@
 
 **Storyboard 8: Organizer Dashboard & Event Creation Flow**
 
-<img width="1000" height="480" alt="image" src="https://github.com/user-attachments/assets/5c398af2-82c0-4dff-8a32-9b4bc68c4ea7" />
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/5c398af2-82c0-4dff-8a32-9b4bc68c4ea7" />
 
 **Storyboard 9: Manage Event & Run Lottery Flow**
 
-<img width="1000" height="480" alt="image" src="https://github.com/user-attachments/assets/b10cdf68-c663-411d-a6d5-9abc24910659" />
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/b10cdf68-c663-411d-a6d5-9abc24910659" />
 
 **Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow**
 
