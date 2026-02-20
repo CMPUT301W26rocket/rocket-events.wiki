@@ -25,4 +25,6 @@
 
 <img width="1000" height="780" alt="image" src="https://github.com/user-attachments/assets/6a1ffdc0-19ce-49dd-b626-17eab1c34217" />
 
+<img width="1066" height="667" alt="image" src="https://github.com/user-attachments/assets/c10ae00e-7ef1-43a9-9ca7-2b452f40c9a2" />
+
 # Admin Storyboards
