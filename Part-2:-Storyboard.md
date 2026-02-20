@@ -2,7 +2,7 @@
 
 **Storyboard 1: App Launch & Role Identification Flow**
 
-<img width="2110" height="1582" alt="image" src="https://github.com/user-attachments/assets/c5f9172d-8673-4f0c-9aa1-059d5e374c82" />
+<img width="2108" height="991" alt="image" src="https://github.com/user-attachments/assets/f17f08fd-f1a3-41d2-a7b0-b5a774b82cc5" />
 
 # Organizer Storyboards
 
