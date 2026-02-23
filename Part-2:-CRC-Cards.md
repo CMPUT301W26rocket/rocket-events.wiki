@@ -187,8 +187,11 @@
 ### Lottery
 | Responsibilities | Collaborators |
 |---|---|
-| Randomly select a specific number of entrants for an event | Event, Entrant, Organizer |
+| Randomly select a specific number of entrants for an event | Waitlist, Event, Organizer |
 | Notify entrants on whether they "win" or "lose" the lottery | Notification |
+| Supports replacement selection when a selected entrant declines/cancels | Waitlist, Invitation, Entrant |
+| Records/maintains the result of a draw for the event | Event, Invitation |
+| Provides draw results for organizer actions and notifications | Organizer, Notification, Invitation |
 
 ### NotificationLog
 | Responsibilities | Collaborators |
