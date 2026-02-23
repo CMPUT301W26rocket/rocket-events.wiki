@@ -157,6 +157,10 @@
 ### EventPoster
 | Responsibilities | Collaborators |
 |---|---|
+| Stores poster/image data associated with an event (image reference/URL/path) | Event, Admin |
+| Associates a poster with a specific event | Event, Organizer |
+| Supports uploading/replacing/removing a poster for an event | Organizer, Admin, Event |
+| Provides poster/image information for event display within the app | Event, Entrant |
 
 ### Invitation
 | Responsibilities | Collaborators |
