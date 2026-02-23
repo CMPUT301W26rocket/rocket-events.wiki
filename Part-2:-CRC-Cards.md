@@ -154,5 +154,43 @@
 | Associates QR code and poster with the event | QRCode, Eventposter |
 | Tracks waitlist and invitation/enrollment records | Waitlist, Invitiation |
 
+### EventPoster
+| Responsibilities | Collaborators |
+|---|---|
+
 ### Invitation
+| Responsibilities | Collaborators |
+|---|---|
+| Stores entrant status for an event (selected, not selected, accepted, declined, cancelled, enrolled) | Entrant, Event |
+| Supports accept/decline/cancel transitions | Entrant, Organizer |
+| Provides final enrolled/cancelled lists | Organizer, Admin |
+
+### Waitlist
+| Responsibilities | Collaborators |
+|---|---|
+| Associate and maintain list of entrants for an event | Event, Entrant |
+| Add/Remove entrant from waitlist | Event, Entrant |
+| Stores waitlist join metadata (join time, geolocation) | Entrant, Event |
+| Provides the pool of eligible entrants for lottery selection/replacement draws | Lottery, Invitation, Event |
+
+### Notification 
+| Responsibilities | Collaborators |
+|---|---|
+| Represents a notification sent in the app | Entrant, Organizer, Event | 
+| Supports notification delivery rules based on entrant preferences | Entrant |
+| Stores notification information needed for auditing/logging | NotificationLog, Organizer, Entrant, Event |
+
+### Lottery
+| Responsibilities | Collaborators |
+|---|---|
+| Randomly select a specific number of entrants for an event | Event, Entrant, Organizer |
+| Notify entrants on whether they "win" or "lose" the lottery | Notification |
+
+### NotificationLog
+| Responsibilities | Collaborators |
+|---|---|
+| Records notification activity sent to entrants (who sent it, who received it, when, and for which event) | Notification, Organizer, Entrant, Event |
+| Stores notification type/category for audit and review (e.g., winner, loser, broadcast, cancellation) | Notification |
+| Provides a reviewable history of notifications for administrators | Administrator |
+
 
