@@ -130,7 +130,7 @@
 ### Organizer (Child of User)
 | Responsibilities | Collaborators |
 |---|---|
-| Creating new events with configurable settings (date, time, title)| Event |
+| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist,  |
 | View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
 
 ### Admin (Child of User)
@@ -138,6 +138,8 @@
 |---|---|
 | Browse and remove events | Event |
 | Browse and remove profiles | User, Entrant, Organizer |
-| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
+| Browse and remove images/posters | Event, EventPoster |
+| Remove organizers who violate policy | User, Organizer |
+| Review logs of notifications sent to entrants by organizers| NotificationLog, Notification, Organizer |
 
 
