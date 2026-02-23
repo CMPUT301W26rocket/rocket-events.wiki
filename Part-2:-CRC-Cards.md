@@ -37,21 +37,6 @@
 | Maps stored records into display friendly history items | FirebaseConnector |
 | Deletes entrant history when profile is deleted (if required) | FirebaseConnector |
 
-### ProfileValidator
-| Responsibilities | Collaborators |
-|---|---|
-| Validates required fields (name, email) | EditProfileActivity |
-| Validates email format and optional phone format | EditProfileActivity |
-| Returns validation errors for UI display | ProfileController |
-
-### RegistrationValidator
-| Responsibilities | Collaborators |
-|---|---|
-| Validates whether the current date/time is within an event’s registration window | EventRepository |
-| Validates that the entrant is eligible to join (not already joined) | EventRepository |
-| Validates capacity rules (signup capacity) | EventRepository |
-| Returns clear allow/deny results for UI/controller messaging | WaitingListController, EventDetailsActivity |
-
 ### FirebaseConnector
 | Responsibilities | Collaborators |
 |---|---|
