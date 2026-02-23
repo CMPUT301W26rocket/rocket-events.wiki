@@ -27,9 +27,11 @@
 
 <img width="1000" height="460" alt="image" src="https://github.com/user-attachments/assets/8893460e-70a4-410f-a594-29afaad5c202" />
 
-Replacement, Notifications, Map, & Entrant Management Flow
+## Replacement, Notifications, Map, & Entrant Management Flow
 
 <img width="1000" height="900" alt="image" src="https://github.com/user-attachments/assets/828ef726-0367-4335-97bc-173b9cc49c51" />
 
 
 # Admin Storyboards
+
+<img width="1000" height="1660" alt="image" src="https://github.com/user-attachments/assets/08631a5c-0225-4ca9-8388-c4eb10f9d7b9" />
