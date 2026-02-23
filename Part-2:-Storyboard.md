@@ -23,9 +23,9 @@
 
 <img width="1000" height="460" alt="image" src="https://github.com/user-attachments/assets/a03ba295-649d-4d3e-aa75-3e5def7a0390" />
 
-## Storyboard 9: Manage Event & Run Lottery Flow
+## Manage Event & Run Lottery Flow
 
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/b10cdf68-c663-411d-a6d5-9abc24910659" />
+<img width="1000" height="460" alt="image" src="https://github.com/user-attachments/assets/8893460e-70a4-410f-a594-29afaad5c202" />
 
 ## Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow
 
