@@ -19,9 +19,9 @@
 
 # Organizer Storyboards
 
-## Storyboard 8: Organizer Dashboard & Event Creation Flow
+## Event Creation Flow
 
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/5c398af2-82c0-4dff-8a32-9b4bc68c4ea7" />
+<img width="1000" height="1010" alt="image" src="https://github.com/user-attachments/assets/d3481538-413c-4330-a592-a64acfd8b03c" />
 
 ## Storyboard 9: Manage Event & Run Lottery Flow
 
