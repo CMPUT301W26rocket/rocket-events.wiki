@@ -21,7 +21,7 @@
 
 ## Event Creation Flow
 
-<img width="1000" height="1010" alt="image" src="https://github.com/user-attachments/assets/d3481538-413c-4330-a592-a64acfd8b03c" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/9f0be1bf-232f-40c8-a32f-5ba79e23baab" />
 
 ## Storyboard 9: Manage Event & Run Lottery Flow
 
