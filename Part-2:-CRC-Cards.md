@@ -1,4 +1,4 @@
-## User
+## User (Parent)
 | Responsibilities | Collaborators |
 |---|---|
 |Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Administrator |
