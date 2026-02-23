@@ -1,15 +1,18 @@
 # Entrant Storyboards
 
-## Storyboard 1: App Launch & Role Identification Flow
+App Launch & Role Identification Flow
 
 <img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/73bcb56a-4391-41d6-afb7-36272aa968eb" />
 
-**Storyboard 2: Browse & View Event Flow**
-**Storyboard 3: Join / Leave Waiting List Flow**
-**Storyboard 4: QR Code Scan Flow**
-**Storyboard 5: Notification & Invitation Response Flow**
-**Storyboard 6: Profile & Settings Management Flow**
-**Storyboard 7: Event History Flow**
+**Browse/View Event Flow & Join/Leave Waiting List Flow**
+
+<img width="2996" height="5208" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
+<img width="2996" height="5208" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
+<img width="2996" height="5208" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
+
+
+**Storyboard 4: QR Code Scan & Notification & Invitation Response Flow**
+**Storyboard 6: Profile & Settings Management & Event History Flow**
 
 # Organizer Storyboards
 
@@ -24,10 +27,6 @@
 ## Storyboard 10: Replacement, Notifications, Map, & Entrant Management Flow
 
 <img width="1000" height="780" alt="image" src="https://github.com/user-attachments/assets/6a1ffdc0-19ce-49dd-b626-17eab1c34217" />
-
-## Storyboard 11: Organizer to Entrant Switch
-
-<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/acf403ad-e88e-4c45-9992-23c546d53bbd" />
 
 
 # Admin Storyboards
