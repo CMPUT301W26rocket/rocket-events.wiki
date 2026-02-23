@@ -2,6 +2,8 @@
 | Responsibilities | Collaborators |
 |---|---|
 |Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Administrator |
+|Functionality to create, delete, or update user profile| Entrant, Organizer, Administrator |
+|Provides identity when performing any public action in the app| Entrant, Organizer, Administrator |
 ## Entrant (Child of User)
 
 ### EventDetailsActivity
