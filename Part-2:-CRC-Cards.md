@@ -5,7 +5,6 @@
 |Functionality to create, delete, or update user profile| Entrant, Organizer, Administrator |
 |Provides identity when performing any public action in the app| Entrant, Organizer, Administrator |
 
-## Types of User
 ## Entrant (Child of User)
 
 ### EventDetailsActivity
@@ -134,6 +133,8 @@
 | Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist |
 | View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
 | Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation |
+| Send notifications to chosen entrants, waitlisted entrants, selected entrants, or cancelled entrants | Notification, Invitation, Event |
+| View final list of entrants & cancelled entrants | Event, Invitation |
 | Export final enrolled entrant list in CSV format | Event, Invitation |
 
 ### Admin (Child of User)
@@ -145,4 +146,13 @@
 | Remove organizers who violate policy | User, Organizer |
 | Review logs of notifications sent to entrants by organizers| NotificationLog, Notification, Organizer |
 
+### Event
+| Responsibilities | Collaborators |
+|---|---|
+| Stores event details and organizer ownership | Organizer, EventPoster |
+| Stores registration period and event constraints/settings | Waitlist |
+| Associates QR code and poster with the event | QRCode, Eventposter |
+| Tracks waitlist and invitation/enrollment records | Waitlist, Invitiation |
+
+### Invitation
 
