@@ -4,6 +4,7 @@
 |Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Administrator |
 |Functionality to create, delete, or update user profile| Entrant, Organizer, Administrator |
 |Provides identity when performing any public action in the app| Entrant, Organizer, Administrator |
+
 ## Entrant (Child of User)
 
 ### EventDetailsActivity
@@ -125,4 +126,18 @@
 | Executes Firestore read operations used by repositories | EventRepository, UserRepository, HistoryRepository |
 | Executes Firestore write/update/delete operations used by repositories | EventRepository, UserRepository, HistoryRepository |
 | Centralizes Firebase configuration so repository code stays consistent | EventRepository, UserRepository, HistoryRepository |
+
+### Organizer (Child of User)
+| Responsibilities | Collaborators |
+|---|---|
+| Creating new events with configurable settings (date, time, title)| Event |
+| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
+
+### Admin (Child of User)
+| Responsibilities | Collaborators |
+|---|---|
+| Browse and remove events | Event |
+| Browse and remove profiles | User, Entrant, Organizer |
+| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
+
 
