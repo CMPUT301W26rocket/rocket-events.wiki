@@ -1,10 +1,10 @@
 # Entrant Storyboards
 
-App Launch & Role Identification Flow
+## App Launch & Role Identification Flow
 
 <img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/73bcb56a-4391-41d6-afb7-36272aa968eb" />
 
-**Browse/View Event Flow & Join/Leave Waiting List Flow**
+## Browse/View Event Flow & Join/Leave Waiting List Flow
 
 <img width="1000" height="1730" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
 
