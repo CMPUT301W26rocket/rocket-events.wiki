@@ -2,7 +2,7 @@
 
 ## App Launch & Role Identification Flow
 
-<img width="1000" height="620" alt="image" src="https://github.com/user-attachments/assets/7a7d93dd-2c1e-418a-a303-9773982b79a8" />
+<img width="1000" height="620" alt="image" src="https://github.com/user-attachments/assets/3ba3ff97-dcd8-40db-a23f-8e9865619af5" />
 
 ## Browse/View Event Flow & Join/Leave Waiting List Flow
 
