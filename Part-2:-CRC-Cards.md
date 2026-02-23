@@ -1,4 +1,8 @@
-## Entrant
+## User
+| Responsibilities | Collaborators |
+|---|---|
+|Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Administrator |
+## Entrant (Child of User)
 
 ### EventDetailsActivity
 | Responsibilities | Collaborators |
