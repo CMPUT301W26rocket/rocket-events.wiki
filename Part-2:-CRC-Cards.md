@@ -5,6 +5,7 @@
 |Functionality to create, delete, or update user profile| Entrant, Organizer, Administrator |
 |Provides identity when performing any public action in the app| Entrant, Organizer, Administrator |
 
+### Types of User
 ## Entrant (Child of User)
 
 ### EventDetailsActivity
