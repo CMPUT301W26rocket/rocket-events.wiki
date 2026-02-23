@@ -130,8 +130,10 @@
 ### Organizer (Child of User)
 | Responsibilities | Collaborators |
 |---|---|
-| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist,  |
+| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist |
 | View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
+| Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation |
+| Export final enrolled entrant list in CSV format | Event, Invitation |
 
 ### Admin (Child of User)
 | Responsibilities | Collaborators |
