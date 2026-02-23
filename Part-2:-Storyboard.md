@@ -6,7 +6,7 @@ App Launch & Role Identification Flow
 
 **Browse/View Event Flow & Join/Leave Waiting List Flow**
 
-<img width="1000" height="1742" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
+<img width="1000" height="1730" alt="image" src="https://github.com/user-attachments/assets/3de369a8-41cf-42cd-8fa7-ef1b57821f9f" />
 
 **Storyboard 4: QR Code Scan & Notification & Invitation Response Flow**
 **Storyboard 6: Profile & Settings Management & Event History Flow**
