@@ -130,4 +130,8 @@
 | Stores/generates a unique QR code for an event | Event, Organizer |
 | Links a QR code to the corresponding event details within the app | Event |
 | Supports QR-based entry into the event sign-up/view flow | Entrant, Event |
+
+### QRCodeScanner
 | Opens camera to scan QR code | ZXing library |
+| Decode QR code content | ZXing library |
+| Navigate to event details screen | EventRepository |
