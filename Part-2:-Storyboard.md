@@ -11,6 +11,7 @@
 ## Profile & Settings Management & Event History Flow
 
 <img width="1000" height="1720" alt="image" src="https://github.com/user-attachments/assets/195b31f9-fc11-49b9-ba4b-d822e8053c2f" />
+<img width="1000" height="1710" alt="image" src="https://github.com/user-attachments/assets/5fbbcd2c-72db-47e1-8984-22c854e51cc3" />
 
 ## QR Code Scan & Notification & Invitation Response Flow
 
