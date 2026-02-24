@@ -24,6 +24,14 @@
 | Remove organizers who violate policy | User, Organizer |
 | Review logs of notifications sent to entrants by organizers| NotificationLog, Notification, Organizer |
 
+### Entrant (Child of User)
+| Responsibilities | Collaborators |
+|---|---|
+| Join/leave an event waitlist (if eligible) | Event, Waitlist |
+| View available events and event details | Event, QRCode, EventPoster |
+| Accept or decline an invitation when selected | Invitation, Event |
+| Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap |
+
 ### Event
 | Responsibilities | Collaborators |
 |---|---|
@@ -31,14 +39,6 @@
 | Stores registration period and event constraints/settings | Waitlist |
 | Associates QR code and poster with the event | QRCode, EventPoster |
 | Tracks waitlist and invitation/enrollment records | Waitlist, Invitation |
-
-## Entrant (Child of User)
-| Responsibilities | Collaborators |
-|---|---|
-| Join/leave an event waitlist (if eligible) | Event, Waitlist |
-| View available events and event details | Event, QRCode, EventPoster |
-| Accept or decline an invitation when selected | Invitation, Event |
-| Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap |
 
 ### EventRepository (Firebase)
 | Responsibilities | Collaborators |
