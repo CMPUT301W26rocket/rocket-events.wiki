@@ -27,18 +27,18 @@
 ### Entrant (Child of User)
 | Responsibilities | Collaborators |
 |---|---|
-| Join/leave an event waitlist (if eligible) | Event, Waitlist |
+| Join/leave an event waitlist (if eligible) | Event, Waitlist, HistoryRepository |
 | View available events and event details | Event, QRCode, EventPoster |
-| Accept or decline an invitation when selected | Invitation, Event |
-| Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap |
+| Accept or decline an invitation when selected | Invitation, Event, HistoryRepository |
+| Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap, HistoryRepository |
 
 ### Event
 | Responsibilities | Collaborators |
 |---|---|
-| Stores event details and organizer ownership | Organizer, EventPoster |
-| Stores registration period and event constraints/settings | Waitlist |
-| Associates QR code and poster with the event | QRCode, EventPoster |
-| Tracks waitlist and invitation/enrollment records | Waitlist, Invitation |
+| Stores event details and organizer ownership | Organizer, EventPoster, EventRepository |
+| Stores registration period and event constraints/settings | Waitlist, EventRepository |
+| Associates QR code and poster with the event | QRCode, EventPoster, EventRepository |
+| Tracks waitlist and invitation/enrollment records | Waitlist, Invitation, EventRepository |
 
 ### EventRepository (Firebase)
 | Responsibilities | Collaborators |
