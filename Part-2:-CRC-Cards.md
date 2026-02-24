@@ -43,6 +43,7 @@
 ### EventRepository (Firebase)
 | Responsibilities | Collaborators |
 |---|---|
+| Adds event data to Firebase | FirebaseConnector |
 | Reads event data from Firebase | FirebaseConnector |
 | Writes waiting list updates to Firebase | FirebaseConnector |
 | Fetches entrant history/status for events | FirebaseConnector |
