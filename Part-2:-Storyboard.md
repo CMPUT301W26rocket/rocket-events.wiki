@@ -16,6 +16,7 @@
 
 <img width="1000" height="1170" alt="image" src="https://github.com/user-attachments/assets/a71e16e3-5c73-47b2-9fc5-7cf7f4224c96" />
 
+<img width="1000" height="1190" alt="image" src="https://github.com/user-attachments/assets/0b1f45f5-94e2-45a1-bbdf-0991d9709225" />
 
 # Organizer Storyboards
 
