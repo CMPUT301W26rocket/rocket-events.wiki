@@ -132,6 +132,8 @@
 | Supports QR-based entry into the event sign-up/view flow | Entrant, Event |
 
 ### QRCodeScanner
+| Responsibilities | Collaborators |
+|---|---|
 | Opens camera to scan QR code | ZXing library |
 | Decode QR code content | ZXing library |
 | Navigate to event details screen | EventRepository |
