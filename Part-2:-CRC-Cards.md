@@ -29,7 +29,7 @@
 |---|---|
 | Join/leave an event waitlist (if eligible) | Event, Waitlist, HistoryRepository, EventRepository |
 | View available events and event details | Event, QRCode, EventPoster, EventRepository |
-| Accept or decline an invitation when selected | Invitation, Event, HistoryRepository, EventRepository |
+| Accept or decline an invitation when selected | Invitation, Event, Waitlist, HistoryRepository, EventRepository |
 | Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap, HistoryRepository |
 
 ### Event
