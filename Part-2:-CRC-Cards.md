@@ -1,9 +1,9 @@
 ## User (Parent)
 | Responsibilities | Collaborators |
 |---|---|
-|Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Administrator |
-|Functionality to create, delete, or update user profile| Entrant, Organizer, Administrator |
-|Provides identity when performing any public action in the app| Entrant, Organizer, Administrator |
+|Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Admin |
+|Functionality to create, delete, or update user profile| Entrant, Organizer, Admin |
+|Provides identity when performing any public action in the app| Entrant, Organizer, Admin |
 
 ### Organizer (Child of User)
 | Responsibilities | Collaborators |
@@ -29,10 +29,16 @@
 |---|---|
 | Stores event details and organizer ownership | Organizer, EventPoster |
 | Stores registration period and event constraints/settings | Waitlist |
-| Associates QR code and poster with the event | QRCode, Eventposter |
-| Tracks waitlist and invitation/enrollment records | Waitlist, Invitiation |
+| Associates QR code and poster with the event | QRCode, EventPoster |
+| Tracks waitlist and invitation/enrollment records | Waitlist, Invitation |
 
 ## Entrant (Child of User)
+| Responsibilities | Collaborators |
+|---|---|
+| Join/leave an event waitlist (if eligible) | Event, Waitlist |
+| View available events and event details | Event, QRCode, EventPoster |
+| Accept or decline an invitation when selected | Invitation, Event |
+| Provide optional geolocation when joining a waitlist if required by the event | Waitlist, Event, GeoMap |
 
 ### EventRepository (Firebase)
 | Responsibilities | Collaborators |
@@ -63,16 +69,6 @@
 | Executes Firestore read operations used by repositories | EventRepository, UserRepository, HistoryRepository |
 | Executes Firestore write/update/delete operations used by repositories | EventRepository, UserRepository, HistoryRepository |
 | Centralizes Firebase configuration so repository code stays consistent | EventRepository, UserRepository, HistoryRepository |
-
-### Organizer (Child of User)
-| Responsibilities | Collaborators |
-|---|---|
-| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist |
-| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
-| Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation |
-| Send notifications to chosen entrants, waitlisted entrants, selected entrants, or cancelled entrants | Notification, Invitation, Event |
-| View final list of entrants & cancelled entrants | Event, Invitation |
-| Export final enrolled entrant list in CSV format | Event, Invitation |
 
 ### EventPoster
 | Responsibilities | Collaborators |
@@ -119,12 +115,18 @@
 |---|---|
 | Records notification activity sent to entrants (who sent it, who received it, when, and for which event) | Notification, Organizer, Entrant, Event |
 | Stores notification type/category for audit and review (e.g., winner, loser, broadcast, cancellation) | Notification |
-| Provides a reviewable history of notifications for administrators | Administrator |
+| Provides a reviewable history of notifications for admins | Admin |
 
 ### GeoMap
 | Responsibilities | Collaborators |
 |---|---|
+| Stores location information for where an entrant joined a waitlist from | Entrant, Waitlist |
+| Provides mapped/location view data for organizers to review entrant join locations | Organizer, Event, Waitlist |
+| Associates location records with a specific event and entrant join action | Event, Entrant, Waitlist |
 
 ### QRCode
 | Responsibilities | Collaborators |
 |---|---|
+| Stores/generates a unique QR code for an event | Event, Organizer |
+| Links a QR code to the corresponding event details within the app | Event |
+| Supports QR-based entry into the event sign-up/view flow | Entrant, Event |
