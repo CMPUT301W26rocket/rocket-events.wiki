@@ -9,7 +9,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist |
-| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist |
+| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist, GeoMap |
 | Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation |
 | Send notifications to chosen entrants, waitlisted entrants, selected entrants, or cancelled entrants | Notification, Invitation, Event |
 | View final list of entrants & cancelled entrants | Event, Invitation |
