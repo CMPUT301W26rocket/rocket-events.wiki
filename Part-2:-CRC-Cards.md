@@ -50,9 +50,9 @@
 ### UserRepository (Firebase)
 | Responsibilities | Collaborators |
 |---|---|
-| Reads entrant profile data from Firebase | FirebaseConnector |
-| Writes entrant profile data to Firebase | FirebaseConnector |
-| Deletes entrant profile data from Firebase | FirebaseConnector |
+| Reads profile data from Firebase | FirebaseConnector |
+| Writes profile data to Firebase | FirebaseConnector |
+| Deletes profile data from Firebase | FirebaseConnector |
 
 ### HistoryRepository (Firebase)
 | Responsibilities | Collaborators |
