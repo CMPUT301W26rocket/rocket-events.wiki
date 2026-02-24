@@ -1,9 +1,9 @@
 ## User (Parent)
 | Responsibilities | Collaborators |
 |---|---|
-|Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Admin |
-|Functionality to create, delete, or update user profile| Entrant, Organizer, Admin |
-|Provides identity when performing any public action in the app| Entrant, Organizer, Admin |
+|Stores common User information (device ID, name, email, phone number)| Entrant, Organizer, Admin, UserRepository |
+|Functionality to create, delete, or update user profile| Entrant, Organizer, Admin, UserRepository |
+|Provides identity when performing any public action in the app| Entrant, Organizer, Admin, UserRepository |
 
 ### Organizer (Child of User)
 | Responsibilities | Collaborators |
