@@ -81,7 +81,7 @@
 ### Invitation
 | Responsibilities | Collaborators |
 |---|---|
-| Stores entrant status for an event (selected, not selected, accepted, declined, cancelled, enrolled) | Entrant, Event |
+| Stores entrant status for an event (selected, not selected, accepted, declined, cancelled, enrolled) | Entrant, Event, HistoryRepository |
 | Supports accept/decline/cancel transitions | Entrant, Organizer |
 | Provides final enrolled/cancelled lists | Organizer, Admin |
 | Ability to download list of enrolled entrants as a CSV | Entrant, Event |
