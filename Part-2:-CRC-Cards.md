@@ -45,7 +45,7 @@
 |---|---|
 | Adds event data to Firebase | FirebaseConnector |
 | Reads event data from Firebase | FirebaseConnector |
-| Writes waitlist/enrollment/cancellation/selection updates to Firebase | FirebaseConnector |
+| Writes waitlist/enrollment/cancellation/pending list updates to Firebase | FirebaseConnector |
 | Fetches entrant history/status for events | FirebaseConnector |
 
 ### UserRepository (Firebase)
