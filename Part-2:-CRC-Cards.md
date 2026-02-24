@@ -19,7 +19,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Browse and remove events | Event |
-| Browse and remove profiles | User, Entrant, Organizer |
+| Browse and remove profiles | User, Entrant, Organizer, UserRepository  |
 | Browse and remove images/posters | Event, EventPoster |
 | Remove organizers who violate policy | User, Organizer |
 | Review logs of notifications sent to entrants by organizers| NotificationLog, Notification, Organizer |
