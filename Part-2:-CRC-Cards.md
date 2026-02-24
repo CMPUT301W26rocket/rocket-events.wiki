@@ -8,12 +8,12 @@
 ### Organizer (Child of User)
 | Responsibilities | Collaborators |
 |---|---|
-| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist |
-| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist, GeoMap |
-| Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation |
-| Send notifications to chosen entrants, waitlisted entrants, selected entrants, or cancelled entrants | Notification, Invitation, Event |
-| View final list of entrants & cancelled entrants | Event, Invitation |
-| Export final enrolled entrant list in CSV format | Event, Invitation |
+| Creating new events with configurable settings (date, time, title, waitlist size, geolocation, period)| Event, Waitlist, EventRepository |
+| View entrants in waiting list and where they joined from (if using geolocation)| Event, Waitlist, GeoMap, EventRepository |
+| Run lotteries and select winners, drawing additional winner(s) if pervious winner(s) decline | Waitlist, Lottery, Event, Invitation, EventRepository |
+| Send notifications to chosen entrants, waitlisted entrants, selected entrants, or cancelled entrants | Notification, Invitation, Event, EventRepository |
+| View final list of entrants & cancelled entrants | Event, Invitation, EventRepository |
+| Export final enrolled entrant list in CSV format | Event, Invitation, EventRepository |
 
 ### Admin (Child of User)
 | Responsibilities | Collaborators |
