@@ -65,10 +65,10 @@
 ### FirebaseConnector
 | Responsibilities | Collaborators |
 |---|---|
-| Connects to Firebase Firestore and provides collection/document references | EventRepository, UserRepository, HistoryRepository |
-| Executes Firestore read operations used by repositories | EventRepository, UserRepository, HistoryRepository |
-| Executes Firestore write/update/delete operations used by repositories | EventRepository, UserRepository, HistoryRepository |
-| Centralizes Firebase configuration so repository code stays consistent | EventRepository, UserRepository, HistoryRepository |
+| Connects to Firebase Firestore and provides collection/document references | EventRepository, UserRepository, HistoryRepository, FirebaseFirestore |
+| Executes Firestore read operations used by repositories | EventRepository, UserRepository, HistoryRepository, FirebaseFirestore |
+| Executes Firestore write/update/delete operations used by repositories | EventRepository, UserRepository, HistoryRepository, FirebaseFirestore |
+| Centralizes Firebase configuration so repository code stays consistent | EventRepository, UserRepository, HistoryRepository, FirebaseFirestore |
 
 ### EventPoster
 | Responsibilities | Collaborators |
