@@ -88,6 +88,7 @@
 | Stores entrant status for an event (selected, not selected, accepted, declined, cancelled, enrolled) | Entrant, Event |
 | Supports accept/decline/cancel transitions | Entrant, Organizer |
 | Provides final enrolled/cancelled lists | Organizer, Admin |
+| Ability to download list of enrolled entrants as a CSV | Entrant, Event |
 
 ### Waitlist
 | Responsibilities | Collaborators |
