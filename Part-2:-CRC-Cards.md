@@ -52,7 +52,6 @@
 |---|---|
 | Reads entrant profile data from Firebase | FirebaseConnector |
 | Writes entrant profile data to Firebase | FirebaseConnector |
-| Updates entrant interests for filtering  | FirebaseConnector |
 | Deletes entrant profile data from Firebase | FirebaseConnector |
 
 ### HistoryRepository (Firebase)
