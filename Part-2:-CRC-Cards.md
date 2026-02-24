@@ -20,7 +20,7 @@
 |---|---|
 | Browse and remove events | Event |
 | Browse and remove profiles | User, Entrant, Organizer, UserRepository |
-| Browse and remove images/posters | Event, EventPoster |
+| Browse and remove images/posters | Event, EventPoster, EventRepository |
 | Remove organizers who violate policy | User, Organizer, UserRepository |
 | Review logs of notifications sent to entrants by organizers| NotificationLog, Notification, Organizer |
 
