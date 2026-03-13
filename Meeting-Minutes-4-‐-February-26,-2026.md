@@ -19,9 +19,10 @@
   * Profile details
 * Mazen:
   * Admin view
-  * Deleting profiles
-  * Deleting organizers
-  * Deleting events
+  * Deleting profiles, organizers, events
+* Leyla:
+  * Browse events
+  * Entrant joining events
 
 **🧮 User Stories & Story Points**
 * Need to clarify expectations for both the halfway checkpoint and final checkpoint
