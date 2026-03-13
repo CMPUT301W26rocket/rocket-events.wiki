@@ -8,6 +8,15 @@
 
 # Takeaways
 
+**🚨 Priority Features**
+* Critical:
+  * Code quality
+  * Tests
+  * Javadocs
+* Less significant:
+  * Other remaining submission components
+  * Mockup improvements after required fixes
+
 **📝 Wiki**
 * reminder to update/maintain meeting notes after each Thursday meeting
 * Make sure team discussions and decisions are documented clearly
