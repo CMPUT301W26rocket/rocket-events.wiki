@@ -8,6 +8,14 @@
 
 # Takeaways
 
+**🚨 Priority Features**
+* Critical:
+  * CRCs
+  * Storyboard
+  * Mockup
+* Not urgent:
+  * Non model class CRCs
+
 **📱 UI Storyboard and mock-ups**
 * Use figma to create storyboard and mock-ups
 * Leyla in charge of Organizer UI/storyboard
