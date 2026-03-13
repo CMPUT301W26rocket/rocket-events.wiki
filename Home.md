@@ -19,6 +19,14 @@ We are aiming to make an event lottery app that allows users to join a waiting l
 
 * [Meeting 2](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-2-%E2%80%90-February-12,-2026)
 
+* [Meeting 3](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-3-%E2%80%90-February-19,-2026)
+
+* [Meeting 4](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-4-%E2%80%90-February-26,-2026)
+
+* [Meeting 5](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-2-%E2%80%90-February-12,-2026)
+
+* [Meeting 6](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Meeting-Minutes-6-%E2%80%90-March-12,-2026)
+
 ## Project Milestones
 * Part 1:
   * [team.txt](https://github.com/CMPUT301W26rocket/rocket-events/blob/main/doc/team.txt)
