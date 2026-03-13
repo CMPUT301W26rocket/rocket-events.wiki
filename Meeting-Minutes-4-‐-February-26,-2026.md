@@ -11,7 +11,8 @@
 **🚨 Priority Features / Assigned Work**
 * Daniel:
   * Create event
-  * Event details (excluding QR functionality)
+  * Event details
+  * QR functionality
   * US 01.01.03, 02.02.01, 02.01.04, 02.01.01, 01.06.02, 01.06.01
 * Santiago:
   * Lottery system
