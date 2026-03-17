@@ -12,7 +12,7 @@
 * Discuss relative size (high/mid/low) of user stories
 * Estimate using relativity
 * At least 40% of total story points should be completed by halfway checkpoint
-* Make Storyboard to enable filtering issues based on labels
+* Make Project Board to enable filtering issues based on labels
 
 **🚨 Priority Features**
 * Critical:
