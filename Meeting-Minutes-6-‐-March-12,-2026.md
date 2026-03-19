@@ -34,3 +34,5 @@
 **🎫 Demo Preparation**
 * Demo to happen next weeks Thursday meeting
 * Save a copy of app right before Friday 5pm deadline to show in demo
+
+** User Stories Completed**
