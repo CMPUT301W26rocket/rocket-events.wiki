@@ -57,3 +57,5 @@
   * Browse events
   * Entrant joining events
   * US 01.05.04, 01.02.01, 02.04.01, 02.01.04, 01.07.01, 01.01.02, 01.01.01
+
+All user Stories of halfway-checkpoint were implemented. No new user stories assigned for this week. 
