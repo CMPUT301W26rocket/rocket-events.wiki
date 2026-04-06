@@ -1,0 +1,20 @@
+# Attendance
+- [X] Leyla
+- [X] Santiago
+- [X] Daniel
+- [X] William
+- [X] Mazen
+
+# Takeaways
+🚨 Priority Features
+* Unread notifications should be visually distinct from read notifications
+  * Color unread notifications differently to improve clarity
+* Wow factor feature must be completed before next deadline
+* Improve visual separation between entrant names in the event sign-up list
+  * Make it easier to distinguish between individual entries
+
+# Next Week
+**🎤 Team Presentation (Lab Session)**
+* Team presentation is taking place at our next lab session
+  * 1 minute setup period followed by a 5 minute presentation
+* Record a 5 minute walkthrough video of the app as a backup in case of technical issues on the day of
