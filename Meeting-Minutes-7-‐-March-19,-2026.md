@@ -30,4 +30,4 @@
 * Assign issues to the project board as you begin working on them
   * Set to In Progress when actively working
   * Set to Done when the issue is closed
-  * TA will be checking this
+  * Helps our TA understand where we are progress wise
