@@ -14,6 +14,9 @@
   * Make it easier to distinguish between individual entries
 
 # Next Week
+**📱 Final Deadline**
+* App, Testing, javadocs, Github wiki, etc must all be finished by Monday at 5pm!
+
 **🎤 Team Presentation (Lab Session)**
 * Team presentation is taking place at our next lab session
   * 1 minute setup period followed by a 5 minute presentation
