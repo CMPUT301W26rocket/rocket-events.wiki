@@ -20,4 +20,5 @@
 **🎤 Team Presentation (Lab Session)**
 * Team presentation is taking place at our next lab session
   * 1 minute setup period followed by a 5 minute presentation
+  * Should be presented as a skit in which we are attempting to sell our product to potential investors
 * Record a 5 minute walkthrough video of the app as a backup in case of technical issues on the day of
