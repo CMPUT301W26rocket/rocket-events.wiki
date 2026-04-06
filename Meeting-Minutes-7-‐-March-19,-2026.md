@@ -6,6 +6,22 @@
 - [ ] William (Notified)
 - [X] Mazen
 
+**🚨 Priority Features / Assigned Work**
+* Daniel:
+  * Comment section
+  * Private events
+* Santiago:
+  * Lottery system
+* William:
+  * Event sorting/filtering
+  * Event searching
+* Mazen:
+  * Admin deleting comments, viewing notifs, etc
+* Leyla:
+  * Notifications
+  * CSV exporting
+  * Geolocation mapping
+
 # Takeaways
 **💸 Firebase Costs**
 * Ask on Discord if anyone else was charged through Firebase
