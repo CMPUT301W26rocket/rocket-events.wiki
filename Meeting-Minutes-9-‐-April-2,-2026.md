@@ -13,6 +13,8 @@
 * Improve visual separation between entrant names in the event sign-up list
   * Make it easier to distinguish between individual entries
 
+
+
 # Next Week
 **📱 Final Deadline**
 * App, Testing, javadocs, Github wiki, etc must all be finished by Monday at 5pm!
