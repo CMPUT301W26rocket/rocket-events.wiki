@@ -16,16 +16,19 @@
   * US 01.01.03, 02.02.01, 02.01.04, 02.01.01, 01.06.02, 01.06.01
 * Santiago:
   * Lottery system
-  * WOW Factor
+  * US 01.05.05, 02.05.02
 * William:
-  * Filtering events
-  * Searching events
+  * Profile creation
+  * Profile details
+  * US 01.04.03, 01.02.04, 01.02.03, 01.02.02
 * Mazen:
-  * Admin stuff (removing comments, viewing notifs, etc)
+  * Admin view
+  * Deleting profiles, organizers, events
+  * US 03.07.01, 03.06.01, 03.05.01, 03.03.01, 03.02.01
 * Leyla:
-  * Notifications
-  * Geolocation
-  * CSV exporting
+  * Browse events
+  * Entrant joining events
+  * US 01.05.04, 01.02.01, 02.04.01, 02.01.04, 01.07.01, 01.01.02, 01.01.01
 
 **🧮 User Stories & Story Points**
 * Need to clarify expectations for both the halfway checkpoint and final checkpoint
