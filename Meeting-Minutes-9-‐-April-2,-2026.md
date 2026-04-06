@@ -6,14 +6,17 @@
 - [X] Mazen
 
 # Takeaways
-🚨 Priority Features
+**🚨 Priority Features**
 * Unread notifications should be visually distinct from read notifications
   * Color unread notifications differently to improve clarity
 * Wow factor feature must be completed before next deadline
 * Improve visual separation between entrant names in the event sign-up list
   * Make it easier to distinguish between individual entries
 
-
+**🛠 Code Quality**
+* File structure looks good
+* UML to be updated to match final checkpoint structure
+* Testing for all classes must be done
 
 # Next Week
 **📱 Final Deadline**
