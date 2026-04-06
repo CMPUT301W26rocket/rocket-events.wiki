@@ -18,7 +18,7 @@
 * UML to be updated to match final checkpoint structure
 * Testing for all classes must be done
 
-**Next Week**
+**Next Week: **
 **📱 Final Deadline**
 * App, Testing, javadocs, Github wiki, etc must all be finished by Monday at 5pm!
 
