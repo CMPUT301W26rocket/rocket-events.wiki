@@ -10,7 +10,7 @@
 
 * Just did a quick demo for TA of everyones progress
 
-**🚨 Priority Features
+**🚨 Priority Features**
 * Try to finish all user issues before next meeting
 * Notifications are top priority
 * Maybe tweak Notif UI
