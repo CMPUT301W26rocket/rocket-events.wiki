@@ -1,1 +1,1 @@
-<img width="1000" height="520" alt="image" src="https://github.com/user-attachments/assets/aaf19fa0-9a90-4749-97db-b6b8f586b783" />
+<img width="1000" height="560" alt="EventLotteryApp drawio" src="https://github.com/user-attachments/assets/98d32df4-e407-4641-b94d-d366e6756cf0" />
