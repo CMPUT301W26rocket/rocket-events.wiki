@@ -13,7 +13,7 @@
   - **Organizers** create and manage events, run lotteries, communicate with
     entrants, and view entrant data including a map of where people joined from
   - **Admins** moderate the platform by browsing and removing events, profiles,
-    images, and comments that violate app policy
+    images, organizers, and comments that violate app policy
 
   Built with Java, Firebase Firestore, and Firebase Storage. Tested with
   421 instrumented UI tests (Espresso + Mockito) and 97 unit tests (JUnit).
