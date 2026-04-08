@@ -12,6 +12,7 @@
 * Wow factor feature must be completed before next deadline
 * Improve visual separation between entrant names in the event sign-up list
   * Make it easier to distinguish between individual entries
+
 **🚨 Assigned Work in Progress**
 * Daniel:
      * US 01.08.01 As an entrant, I want to post a comment on an event.
