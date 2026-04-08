@@ -45,4 +45,5 @@ We are aiming to make an event lottery app that allows users to join a waiting l
   * [UML Class Diagrams](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Part-3-&-4:-UML)
 * Part 4:
   * [UML Class Diagrams](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Part-3-&-4:-UML)
+  * [Installation & Running the Project](https://github.com/CMPUT301W26rocket/rocket-events/wiki/Part-4:-Installation-&-Running-the-Project)
 
