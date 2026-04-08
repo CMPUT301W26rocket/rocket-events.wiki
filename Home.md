@@ -2,11 +2,11 @@
                   
   Rocket Events is an Android app that runs fair lotteries for event registration.
   Instead of first-come-first-served sign-ups, organizers set a waitlist period,
-  and when registration closes the app randomly selects winners — giving everyone
-  an equal chance regardless of when they signed up.
+  and when registration closes the app randomly selects winners, giving everyone
+  an equal chance regardless of when they signed up!
 
   The app supports three types of users, all identified by their device ID with
-  no username or password required:
+  no unique username or password required:
 
   - **Entrants** browse and join event waitlists, receive lottery results as
     in-app notifications, and track their event history
@@ -16,7 +16,7 @@
     images, and comments that violate app policy
 
   Built with Java, Firebase Firestore, and Firebase Storage. Tested with
-  421 instrumented UI tests (Espresso) and 97 unit tests (JUnit + Mockito).
+  421 instrumented UI tests (Espresso + Mockito) and 97 unit tests (JUnit).
 
   ---
 
