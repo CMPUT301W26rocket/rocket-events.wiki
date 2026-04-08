@@ -48,6 +48,7 @@
 * Mazen:
     * US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
     * US 03.10.01 As an administrator, I want to remove event comments that violate app policy.
+    * US 03.09.01 As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile.
 
 * Leyla:
     * US 01.05.06 As an entrant, I want to receive a notification that I’ve been invited to join the waiting list for a private event.
